@@ -1,0 +1,4 @@
+.wrangler/
+public/big-asset.js
+node_modules/
+bug-report.md
